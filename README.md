@@ -453,10 +453,3 @@ This project is designed to demonstrate **production-grade software engineering*
 
 This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
 
----
-
-<div align="center">
-
-Built as a flagship portfolio project demonstrating senior-level full-stack AI engineering.
-
-</div>
